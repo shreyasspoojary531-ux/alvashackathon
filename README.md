@@ -1,3 +1,5 @@
+BTW WE WON THE HACKTHON !
+
 # Vendora AI
 
 An AI operations copilot for Indian micro and small businesses (wholesale grocery & stationery demo store: **Vendora AI**). Built with **Next.js (App Router, JavaScript)**, **Tailwind CSS**, **Express + LangGraph.js**, **Supabase Postgres (`pg_trgm` + `pgvector`)**, **Razorpay (Test Mode)**, **Web Push (`web-push`)**, **`node-cron`**, and **PDFKit**.
