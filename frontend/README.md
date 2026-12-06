@@ -1,3 +1,4 @@
+BTW WE WON THE HACKTHON !
 # Operations Copilot — Frontend
 
 Next.js (App Router, JavaScript) + Tailwind CSS frontend for the Indian SMB AI Operations Copilot.
